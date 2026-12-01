@@ -25,7 +25,7 @@ upstream:
     # binding-fetch-upstream when it brings in a newer release, which makes this the one
     # place the version lives.
     track: stable
-    current: v4.4.1
+    current: v4.5.0
 
   # One entry per header rather than the directory, which is what this used to be. A
   # directory source is compared by hashing everything under `path`, and this tree can

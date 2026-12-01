@@ -8,10 +8,10 @@ namespace Evergine.Bindings.Embree
 	public static partial class Embree
 	{
 		public const uint VERSION_MAJOR = 4;
-		public const uint VERSION_MINOR = 4;
-		public const uint VERSION_PATCH = 1;
-		public const uint VERSION = 40401;
-		public const string VERSION_STRING = "4.4.1";
+		public const uint VERSION_MINOR = 5;
+		public const uint VERSION_PATCH = 0;
+		public const uint VERSION = 40500;
+		public const string VERSION_STRING = "4.5.0";
 		public const uint MAX_INSTANCE_LEVEL_COUNT = 1;
 		public const uint MAX_TIME_STEP_COUNT = 129;
 		public const uint MIN_WIDTH = 0;
