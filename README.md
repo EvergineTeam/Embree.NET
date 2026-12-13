@@ -8,6 +8,8 @@ This binding is generated from the Embree release:
 [![CD](https://github.com/EvergineTeam/Embree.NET/actions/workflows/CD.yml/badge.svg)](https://github.com/EvergineTeam/Embree.NET/actions/workflows/CD.yml)
 [![Nuget](https://img.shields.io/nuget/v/Evergine.Bindings.Embree?logo=nuget)](https://www.nuget.org/packages/Evergine.Bindings.Embree)
 
+> Targets .NET 11 (`net11.0`). On .NET 10, stay on `Evergine.Bindings.Embree` 2026.12.1.6, the last version built for it.
+
 ## Purpose
 
 Embree is Intel's high-performance ray tracing kernel library. It builds acceleration
