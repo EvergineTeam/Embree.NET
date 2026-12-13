@@ -60,8 +60,8 @@ jobs:
       generator-project: "EmbreeGen/EmbreeGen.csproj"
       generator-name: "EmbreeGen"
       binding-project: "Evergine.Bindings.Embree/Evergine.Bindings.Embree.csproj"
-      target-framework: "net10.0"
-      dotnet-version: "10.x"
+      target-framework: "net11.0"
+      dotnet-version: "11.x"
       nuget-version: "6.x"
       # See CI.yml: this generator parses against its own stub headers, so unlike most of
       # the fleet it does not need a Windows runner.
