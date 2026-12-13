@@ -20,8 +20,8 @@ jobs:
       generator-project: "EmbreeGen/EmbreeGen.csproj"
       generator-name: "EmbreeGen"
       binding-project: "Evergine.Bindings.Embree/Evergine.Bindings.Embree.csproj"
-      target-framework: "net10.0"
-      dotnet-version: "10.x"
+      target-framework: "net11.0"
+      dotnet-version: "11.x"
       # Generation runs on Linux, which most of the fleet cannot do: the libclang in the
       # CppAst package carries no system include paths and none of its own builtin headers,
       # so <stddef.h> and <stdbool.h> fail to resolve there. This generator sidesteps that

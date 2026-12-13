@@ -5,7 +5,7 @@ toolbox: 1.29.0
 package:
   id: Evergine.Bindings.Embree
   project: Evergine.Bindings.Embree/Evergine.Bindings.Embree.csproj
-  target-framework: net10.0
+  target-framework: net11.0
   # linux-x64, unlike most bindings in the fleet. The CppAst generator parses against the
   # stub system headers in EmbreeGen/Headers/stubs against a pinned x86_64 target, so it
   # does not depend on the libclang include paths that force MeshOptimizer, RenderDoc and
